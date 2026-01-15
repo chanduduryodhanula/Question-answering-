@@ -1,0 +1,9 @@
+experiments
+rag-assistant
+.env
+mcqgen
+.ipynb_checkpoints
+__pycache__
+assistant
+.DS_Store
+rag
